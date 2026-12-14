@@ -1,0 +1,7 @@
+<script>start("c:\\Users\\proud\\onyx-portfolio\\");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("index.html","index.html",0,9589,"9.4 kB",1797230601,"12/14/26, 8:43:21 AM");</script>
+<script>addRow("PROJECT_DOCUMENT.md","PROJECT_DOCUMENT.md",0,2460,"2.4 kB",1797230601,"12/14/26, 8:43:21 AM");</script>
+<script>addRow("README.md","README.md",0,1470,"1.4 kB",1797230601,"12/14/26, 8:43:21 AM");</script>
+<script>addRow("script.js","script.js",0,1843,"1.8 kB",1797230601,"12/14/26, 8:43:21 AM");</script>
+<script>addRow("styles.css","styles.css",0,12157,"11.9 kB",1797230601,"12/14/26, 8:43:21 AM");</script>
